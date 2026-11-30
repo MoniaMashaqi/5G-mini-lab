@@ -17,3 +17,6 @@ Linux, Docker with Compose v2, git, about 10 GB free disk, Internet.
 
 ## Credits
 Open5GS, UERANSIM, and docker_open5gs by Supreeth Herle.
+
+Tip: if you ran the lab before on this machine, run 
+./lab.sh down first.
