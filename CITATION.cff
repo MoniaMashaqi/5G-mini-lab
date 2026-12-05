@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+title: "5G-mini-lab: a 5G network in three commands"
+type: software
+authors:
+  - family-names: "Mashaqi"
+    given-names: "Monia"
+    affiliation: "Department of Cybersecurity, An-Najah National University"
+repository-code: "https://github.com/MoniaMashaqi/5G-mini-lab"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-05"
+keywords:
+  - 5G
+  - Open5GS
+  - UERANSIM
+  - Docker
+  - Wireshark
+  - automation
+  - reproducibility
+abstract: >-
+  A complete 5G standalone network in software (Open5GS core, UERANSIM
+  simulated base station and phone) packaged in Docker and operated with
+  three commands, finishing with an automatic PASS/FAIL connectivity test
+  and a saved report.
